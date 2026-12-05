@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101b24"><link rel="manifest" href="manifest.webmanifest">
+<title>ClearVoice</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header><div class="brand"><span class="mark">≋</span><div><h1>ClearVoice</h1><small>عزل الموسيقى عن الكلام</small></div></div><span class="pill">نسخة تجريبية</span></header>
+  <section class="hero">
+    <div class="wave">〰</div><h2>الصوت النقي يبدأ هنا</h2>
+    <p>استيراد ملف صوتي أو اختبار مدخل الميكروفون. محرك فصل الموسيقى سيُضاف في المرحلة التالية.</p>
+  </section>
+  <section class="panel">
+    <h3>مصدر الصوت</h3>
+    <label class="filebtn">اختيار ملف صوتي <input id="file" type="file" accept="audio/*"></label>
+    <p id="filename" class="muted">لم يتم اختيار ملف</p>
+    <audio id="player" controls hidden></audio>
+    <div class="separator"><span>أو</span></div>
+    <button id="micBtn" class="secondary">اختبار الميكروفون</button>
+    <p id="status" class="status" aria-live="polite">جاهز. اختر ملفاً صوتياً للبدء.</p>
+  </section>
+  <section class="panel">
+    <h3>إعدادات الإخراج</h3>
+    <div class="choices">
+      <button class="choice active" data-output="speaker">سماعة الهاتف</button>
+      <button class="choice" data-output="headphones">سماعات الأذن</button>
+    </div>
+    <label class="rangeLabel" for="strength">قوة العزل <b id="strengthValue">80%</b></label>
+    <input id="strength" type="range" min="0" max="100" value="80">
+    <p class="muted tiny">هذا الإعداد واجهة تحضيرية حالياً؛ لن يؤثر في الصوت حتى ربط نموذج الفصل.</p>
+  </section>
+  <section class="notice"><b>مهم:</b> هذه النسخة لا تزيل الموسيقى بعد. متصفح iPhone لا يسمح للتطبيق بالتقاط الصوت الداخلي من TikTok أو Instagram. اختبار الميكروفون يطلب إذن الوصول فقط ولا يحفظ الصوت.</section>
+  <footer>ClearVoice · خصوصيتك أولاً · لا يتم رفع الملفات أو حفظها في هذه النسخة</footer>
+</main>
+<script src="app.js"></script>
+</body></html>
